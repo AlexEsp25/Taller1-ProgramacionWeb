@@ -97,7 +97,7 @@ console.log(`División: ${resultados.division}`);
 function generarUsuario(nombreCompleto) {
   return nombreCompleto
     .toLowerCase()
-    .replace(/\s+/g, "") + "_dev"; // Esta parte elimina espacios y agrega "_dev" :)
+    .replace(/\s+/g, "") + "_dev"; // Esta parte elimina espacios y agrega "_dev" :p
 }
 
 // Prueba
